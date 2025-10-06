@@ -36,6 +36,7 @@ SELECT nama
 FROM siswa
 WHERE jurusan = 'IPA';
 
+--query SELECT, UPDATE, dan DELETE
 SELECT s.nama, AVG(n.nilai) AS rata_nilai
 FROM siswa s
 JOIN nilai n ON s.id = n.siswa_id
